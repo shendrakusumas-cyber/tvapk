@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">TV Kita</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_favorites">Favorit</string>
+    <string name="nav_playlists">Daftar TV</string>
+
+    <string name="search_placeholder">Cari channel…</string>
+    <string name="search_clear">Hapus pencarian</string>
+    <string name="action_refresh">Muat Ulang</string>
+    <string name="action_search">Cari</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_next_channel">Berikutnya</string>
+    <string name="action_prev_channel">Sebelumnya</string>
+    <string name="action_channels">Daftar Channel</string>
+    <string name="action_favorite_add">Tambah ke favorit</string>
+    <string name="action_favorite_remove">Hapus dari favorit</string>
+    <string name="action_aspect_fit">Pas</string>
+    <string name="action_aspect_fill">Penuh</string>
+    <string name="action_aspect_zoom">Zoom</string>
+    <string name="action_play">Putar</string>
+    <string name="action_pause">Jeda</string>
+    <string name="action_mute">Bisukan</string>
+    <string name="action_unmute">Suara</string>
+    <string name="action_quality_best">Terbaik</string>
+    <string name="action_quality_auto">Otomatis</string>
+
+    <string name="badge_live">LIVE</string>
+    <string name="label_loading_channels">Memuat ratusan channel…</string>
+    <string name="label_buffering">Menghubungkan siaran…</string>
+    <string name="label_channels_count">%1$d channel</string>
+    <string name="label_recently_watched">Terakhir Ditonton</string>
+    <string name="label_all_channels">Semua Channel</string>
+
+    <string name="error_stream_title">Siaran Sedang Tidak Tersedia</string>
+    <string name="error_stream_desc">Channel ini mungkin sedang offline atau dibatasi wilayah. Coba lagi atau pindah ke channel berikutnya.</string>
+    <string name="error_load_playlist">Gagal memuat daftar channel. Periksa koneksi internet Anda lalu coba lagi.</string>
+
+    <string name="empty_favorites_title">Belum Ada Channel Favorit</string>
+    <string name="empty_favorites_desc">Tekan ikon bintang pada channel favorit agar mudah ditemukan di sini.</string>
+    <string name="empty_search_title">Channel Tidak Ditemukan</string>
+    <string name="empty_search_desc">Coba gunakan kata kunci lain atau pilih kategori Semua.</string>
+    <string name="empty_channels_title">Daftar Channel Kosong</string>
+    <string name="empty_channels_desc">Muat ulang paket channel atau aktifkan sumber playlist di tab Daftar TV.</string>
+
+    <string name="playlist_header_title">Sumber Daftar Channel</string>
+    <string name="playlist_header_desc">Aktifkan paket siaran publik atau tambahkan tautan M3U milik Anda sendiri.</string>
+    <string name="playlist_add_title">Tambah Playlist M3U</string>
+    <string name="playlist_name_hint">Nama daftar (mis. TV Rumah)</string>
+    <string name="playlist_url_hint">https://contoh.com/playlist.m3u</string>
+    <string name="playlist_add_button">Tambah &amp; Muat</string>
+    <string name="playlist_refresh_all">Perbarui Semua Channel</string>
+    <string name="playlist_invalid_url">Masukkan tautan http:// atau https:// yang valid</string>
+    <string name="playlist_mode_label">Mode Performa</string>
+    <string name="playlist_delete">Hapus playlist</string>
+    <string name="hint_tv_remote">Tips Remote TV: Atas/Bawah untuk ganti channel, OK untuk kontrol.</string>
+    <string name="subtitle_home">Siap ditonton • © Mas Hendra</string>
+    <string name="copyright_notice">TV Kita • © Mas Hendra</string>
+</resources>

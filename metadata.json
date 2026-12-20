@@ -1,0 +1,6 @@
+{
+  "name": "TV Kita",
+  "description": "Aplikasi TV internet ringan dengan ratusan channel lokal dan dunia, navigasi mudah untuk Android TV dan ponsel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
